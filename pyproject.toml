@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "translator-pro-ai-mcp"
-version = "1.0.10"
+version = "1.0.11"
 readme = "README.md"
 description = "AI-powered translator pro ai MCP server for agents. Supports translate text, detect language, compare translations. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-translator-pro-ai-mcp = "server:main"
-translator_pro_ai_mcp = "server:main"
+translator-pro-ai-mcp = "translator_pro_ai_mcp.server:main"
+translator_pro_ai_mcp = "translator_pro_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["translator_pro_ai_mcp"]

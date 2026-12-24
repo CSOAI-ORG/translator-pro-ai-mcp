@@ -4,7 +4,7 @@ import urllib.error as _meter_urlerr
 """
 Translation, language detection, and multilingual utilities — MEOK AI Labs."""
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json
 import re
